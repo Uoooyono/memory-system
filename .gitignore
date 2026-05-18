@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Memory System data (runtime generated)
+memory-data/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Vexus native binaries (committed via npm publish, not source)
+# *.node is tracked - these are the prebuilt binaries
+
+# Logs
+logs/
+*.log
+DebugLog/
+
+# Test coverage
+coverage/
+
+# Temp files
+tmp/
+temp/
